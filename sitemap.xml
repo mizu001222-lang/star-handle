@@ -1,255 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://handle.starhome-enc.com/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/window-handle/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/part/crescent/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/part/locking-gear/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/part/rod/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dongtan-lx/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/hanwha-compat/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/gwanak-youngrim/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/kcc-locking/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/siheung-crescent/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/brand/lx/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/brand/hanwha/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/brand/younglim/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/part/compat/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/sejong-gumgang-handle/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/sejong-gumgang-rod/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/yeongtong-haerington/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dobong-sup/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/seoul-raemian5/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/ansan-parkpurgio/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/misa-gangbyeon/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dongtan-bando-zin/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/jung-sinan-rod/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/bucheon-jcounty-rod/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/lx-zin-striker/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/sejong-jochiwon/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dana-palace/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/jinjeop-namyang/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/yongsan-hanwha-white/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dasedae-hanwha/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/hanwha-discontinued/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dongtan-hanwha-gear/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/bupyeong-seobohanum/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/hyangnam-younglim/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/younglim-broken-rod/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/huigreen-dolphin/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/uiwang-hyundai-gear/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/towin-sangbong/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/yongsan-system/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/dongtan-dongyang/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://handle.starhome-enc.com/cases/yongin-gangnam-maeul/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<url><loc>https://handle.starhome-enc.com/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/window-handle/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/part/crescent/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/part/locking-gear/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/part/rod/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/part/compat/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/brand/lx/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/brand/hanwha/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/brand/younglim/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/guide/symptom-check/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/guide/spec-check/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dongtan-lakeedu-lx/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/yongin-gangnam-maeul/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dongtan-dongyang/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dana-palace/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/yongsan-system/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/jinjeop-namyang/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/huigreen-dolphin/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/uiwang-hyundai-gear/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/gwanak-youngrim/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/yeongtong-haerington/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/ansan-parkpurgio/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/bucheon-jcounty-rod/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/bupyeong-seobohanum/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/bupyeong-seobohanum-rod/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/younglim-broken-rod/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/siheung-crescent/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/kcc-locking/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dobong-sup/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dobong-sup-lx/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/misa-gangbyeon/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/seoul-raemian5/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/yongsan-hanwha-white/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/towin-sangbong/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dongtan-bando-zin/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dongtan-lx/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dasedae-hanwha/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/yongsan-brownstone-hanwha/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/lx-worn-axis/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/sejong-jochiwon/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/gwangmyeong-hanwha/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/wirye-jiwell/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dasan-kcc-gear/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/lx-zin-loose/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/hyangnam-younglim/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/hanwha-compat/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/lx-zin-striker/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/hanwha-discontinued/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/hanbando-lx/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/locking-key/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/jung-sinan-rod/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/suwon-lx-house/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/dongtan-hanwha-gear/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/geumgang-lx-repair/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/geumgang-lx-broken/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/geumgang-lx-set/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/sejong-gumgang-handle/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://handle.starhome-enc.com/cases/sejong-gumgang-rod/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
