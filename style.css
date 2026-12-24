@@ -203,3 +203,16 @@ h1,h2,h3{font-family:"Manrope","Noto Sans KR",sans-serif;font-weight:800;line-he
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (max-width:760px){.lv .dial{right:-22%;top:calc(var(--hdr) + 10px);width:78vw}}
 @media (prefers-reduced-motion:reduce){.lv .arm,.lv .latch,.lv .dial:before{animation:none}.lv .arm{transform:rotate(45deg)}}
+
+/* fx 2026-12-24: 페이지 전환, 읽기 진행 막대, 누름 반응 (지원 안 하는 브라우저는 그냥 무시) */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:fxout .16s cubic-bezier(.23,1,.32,1) both}
+::view-transition-new(root){animation:fxin .34s cubic-bezier(.23,1,.32,1) both}
+@keyframes fxout{to{opacity:0}}
+@keyframes fxin{from{opacity:0;transform:translateY(12px)}}
+@supports (animation-timeline:scroll()){
+body::after{content:"";position:fixed;left:0;right:0;top:0;height:3px;z-index:9999;pointer-events:none;background:var(--ember,var(--acc,var(--ac,var(--y,#e8551f))));transform-origin:0 50%;transform:scaleX(0);animation:fxprog linear both;animation-timeline:scroll(root)}
+@keyframes fxprog{to{transform:scaleX(1)}}
+}
+.btn:active,.btns a:active,a[class*="btn"]:active,button:active{scale:.97}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.btn:active,.btns a:active,a[class*="btn"]:active,button:active{scale:none}}
